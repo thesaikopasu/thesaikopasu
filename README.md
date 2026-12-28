@@ -95,7 +95,7 @@ interests:
 
 <a href="https://buildlog.cv"><img src="https://img.shields.io/badge/Website-buildlog.cv-0B3D2E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 <a href="https://t.me/TheSaikopasu"><img src="https://img.shields.io/badge/Telegram-%40TheSaikopasu-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="mailto:Erfan.Business@gmail.com"><img src="https://img.shields.io/badge/Email-Erfan.Business%40gmail.com-3B1D5E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:the.saikopasu@gmail.com"><img src="https://img.shields.io/badge/Email-the.saikopasu%40gmail.com-3B1D5E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/><br/>
 

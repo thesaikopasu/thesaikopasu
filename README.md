@@ -78,12 +78,12 @@ interests:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=thesaikopasu&show_icons=true&hide_border=true&bg_color=0D1117&title_color=34D399&icon_color=A78BFA&text_color=D8D5D8&rank_icon=github" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=thesaikopasu&layout=compact&hide_border=true&bg_color=0D1117&title_color=34D399&text_color=D8D5D8" alt="Top languages" />
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=thesaikopasu&show_icons=true&hide_border=true&bg_color=0D1117&title_color=34D399&icon_color=A78BFA&text_color=D8D5D8&rank_icon=github" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=thesaikopasu&layout=compact&hide_border=true&bg_color=0D1117&title_color=34D399&text_color=D8D5D8" alt="Top languages" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=thesaikopasu&hide_border=true&background=0D1117&ring=34D399&fire=A78BFA&currStreakLabel=34D399&sideLabels=D8D5D8&dates=8B949E" alt="Contribution streak" />
+<img width="70%" src="https://streak-stats.demolab.com/?user=thesaikopasu&hide_border=true&background=0D1117&ring=34D399&fire=A78BFA&currStreakLabel=34D399&sideLabels=D8D5D8&sideNums=FFFFFF&currStreakNum=FFFFFF&dates=8B949E" alt="Contribution streak" />
 
 </div>
 

@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050807,50:0B3D2E,100:3B1D5E&height=210&section=header&text=The-Saikopasu&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frontend%20Developer%20%C2%B7%20Building%20small%2C%20useful%20web%20apps&descAlignY=58&descSize=16" alt="The-Saikopasu" width="100%" />
 
 <a href="https://github.com/thesaikopasu">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=34D399&center=true&vCenter=true&width=700&height=50&lines=Persian-first%2C+minimal%2C+dark;React+%C2%B7+Next.js+%C2%B7+TypeScript;Always+learning%2C+always+building" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=34D399&center=true&vCenter=true&width=700&height=50&lines=Building+web+apps+people+actually+use;React+%C2%B7+Next.js+%C2%B7+TypeScript;Always+learning%2C+always+building" alt="Typing animation" />
 </a>
 
 <p>
@@ -26,7 +26,7 @@
 
 ## 👋 About Me
 
-I'm a **frontend developer** building small, useful web apps — Persian-first, minimal, and dark. I learn by building real projects and write down what I build, where I got stuck, and how I solved it in my building notebook, [buildlog.cv](https://buildlog.cv).
+I'm a **frontend developer** who builds web apps people actually use — from a Persian film picker to Telegram automation. I learn by shipping real projects and write down what I built, where I got stuck, and how I solved it in my building notebook, [buildlog.cv](https://buildlog.cv).
 
 ```yaml
 identity: The-Saikopasu

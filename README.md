@@ -35,7 +35,7 @@ focus:
   - Persian / RTL web apps
   - Automation & bots
 environment:
-  - CachyOS (Arch) · Hyprland
+  - CachyOS (Arch) · MangoWM
   - VS Code · Neovim
 interests:
   - Language learning
